@@ -1,0 +1,3 @@
+name,slug,icon,description,status,sort_order
+Civil Services,civil-services,bi-bank,UPSC/BPSC category,active,1
+Engineering,engineering,bi-mortarboard,Engineering category,active,2
